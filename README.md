@@ -31,5 +31,6 @@ Below is a log of the problems I have solved so far:
 | # | Problem Title | Difficulty | Language | Solution |
 |---|---|---|---|---|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/description/) | 🟢 Easy | Go | [View Code](./easy/two_sum_01) |
+| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/description/) | 🟡 Medium | Java | [View Code](./medium/add_two_numbers_02) |
 ---
 *Continuously learning and coding.* 💻
